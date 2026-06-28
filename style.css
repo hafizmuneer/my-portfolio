@@ -1,0 +1,257 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+.navbar{
+    background-color: rgb(96, 96, 121);
+    text-transform: capitalize;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-right: 50px;
+    list-style: none;
+    text-decoration: none;
+    color: black;
+    height: 40px;
+    padding-left: 50px;
+    position: sticky;
+}
+
+.box1{
+    background-color: rgb(6, 6, 15);
+    color: aliceblue;
+    width: 100%;
+    height: 50vh;
+    text-transform: capitalize;
+    padding-left: 50px;
+    padding-top: 80px;
+    display: flex;
+    justify-content: space-between;
+    
+}.ul1{
+    display: flex;
+    text-decoration: none;
+    list-style: none;
+    gap: 20px;
+}
+.box1 i{
+    padding-right: 120px;
+    padding-top: 300px;
+    font-size: 30px;
+    
+}
+.myimage{
+     width: 300px;
+    height: 40vh;
+    border-radius: 50%;
+    border: solid;
+    border-width: 7px;
+    transition: all 3s ;
+
+}
+.box2{
+    padding-right: 80px;
+    
+}
+.cards{ background-color: rgb(8, 2, 2);
+    width: 100%;
+    height: 50vh;
+    color: aliceblue;
+    display: flex;
+    align-items: center;
+    animation-name: cardanimation;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+}
+@keyframes cardanimation{
+    25%{
+        color: rgb(224, 158, 71);
+    }
+}
+.cards :hover{
+    background-color: rgb(4, 19, 19);
+}
+.h1{
+    text-align: center;
+    margin: 30px;
+}
+.card1{
+    border: solid;
+    align-items: center;
+    width: 200px;
+    height: 100px;
+    text-align: center;
+    padding: 25px;
+    border-radius:10% ;
+    margin: 23px;
+    background-color: rgb(23, 5, 39);
+    text-transform: capitalize;
+}
+.card2{
+    border: solid;
+    align-items: center;
+    width: 200px;
+    height: 100px;
+    text-align: center;
+    padding: 25px;
+    border-radius:10% ;
+    margin: 23px;
+    background-color: rgb(23, 5, 39);
+    text-transform: capitalize;
+}
+.card3{
+    border: solid;
+    align-items: center;
+    width: 200px;
+    height: 100px;
+    text-align: center;
+    padding: 25px;
+    border-radius:10% ;
+    margin: 23px;
+    background-color: rgb(23, 5, 39);
+    text-transform: capitalize;
+}
+.card4{
+    border: solid;
+    align-items: center;
+    width: 200px;
+    height: 100px;
+    text-align: center;
+    padding: 25px;
+    border-radius:10% ;
+    margin: 23px;
+    background-color: rgb(23, 5, 39);
+    text-transform: capitalize;
+}
+.main{
+    background-color: rgb(168, 167, 218);
+    width: 100%;
+}
+.aboutme{
+    width: 70%;
+    height: 60vh;
+    background-color: rgb(219, 203, 203);
+    color: rgb(1, 9, 15);
+    margin-left: 210px;
+    margin-top: 20px;
+    text-align: center;
+    text-transform: capitalize;
+    padding: 20px;
+    border-color: black;
+    border: solid;
+    border-radius: 30px;
+    border-width: 8px;
+    animation-name: aboutme;
+    animation-duration: 4s;
+    animation-iteration-count: 3;
+}
+
+@keyframes aboutme{
+    50%{
+        color: #f85408;
+    }
+    75%{
+        color: rgb(15, 196, 45);
+    }
+}
+.hobbies{
+     width: 70%;
+    height: 60vh;
+    background-color: rgb(219, 203, 203);
+    color: rgb(1, 9, 15);
+    margin-left: 210px;
+    margin-top: 20px;
+    text-align: center;
+    text-transform: capitalize;
+    padding: 20px;
+    border-color: black;
+    border: solid;
+    border-radius: 30px;
+    border-width: 8px; 
+     animation-name: aboutme;
+    animation-duration: 4s;
+    animation-iteration-count: 3;
+}
+@keyframes aboutme{
+    50%{
+        color: #f85408;
+    }
+    75%{
+        color: rgb(15, 196, 45);
+    }
+}
+.goal{
+    width: 70%;
+    height: 60vh;
+    background-color: rgb(41, 21, 59);
+     margin-left: 210px;
+    margin-top: 20px;
+    text-align: center;
+    text-transform: capitalize;
+    padding: 20px;
+    border: solid;
+    border-radius: 30px;
+    border-width: 8px; 
+    color: rgb(16, 253, 68);
+}
+.img1{
+    display: flex;
+}
+.content1{
+    text-transform: capitalize;
+    padding-left: 30px;
+    padding-top: 80px;
+}
+.img2{
+    display: flex;
+}
+.content2{
+    text-transform: capitalize;
+    padding-left: 30px;
+    padding-top: 150px;
+}
+.projects{
+    text-align: center;
+    background-color: rgb(221, 204, 46);
+    width: 100%;
+    height: 30vh;
+    margin-top: 30PX;
+    padding-top: 20px;
+    text-transform: uppercase;
+    color: rgb(32, 19, 206);
+}
+.btn{
+    background-color: rgb(1, 15, 61);
+    padding: 20px;
+    border: solid;
+    color: rgb(207, 166, 166);
+    border-radius: 30%;
+    animation-name: button;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+}
+@keyframes button{
+    50%{
+        color: black;
+        background-color: rgb(194, 100, 166);
+    }
+    80%{
+        color: rgb(255, 5, 38);
+        background-color: rgb(127, 127, 160);
+    }
+}
+.contact{
+    background-color: rgb(7, 7, 15);
+    width: 100%;
+    height: 20vh;
+    color: aliceblue;
+    /* text-align: center; */
+    padding-top: 20px;
+    text-transform: capitalize;
+    font-weight: bold;
+    padding-left: 50px;
+    
+}
+.contact h1{
+    text-align: center;
+}
